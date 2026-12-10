@@ -1,0 +1,981 @@
+{
+  "date": "2026-12-10",
+  "stage": "Stage 1: top-venue research taste only; no project method design or experiments",
+  "legacy_reference_layer": "32 positive cases plus 1 comparison; not 33 newly reread full papers",
+  "materials_obtained": 37,
+  "key_passage_review_count": 27,
+  "other_screen_only_count": 10,
+  "year_range_2022_2026_count": 22,
+  "reading_limit": "Selected original passages checked, not complete proof audits or experiment reproductions. Retrieval is not counted as reading. Version and venue must not be inferred from filenames.",
+  "primary_metadata_checks": [
+    {
+      "topic": "CWC actually ICRA2015",
+      "url": "https://scaron.info/publications/icra-2015.html"
+    },
+    {
+      "topic": "SPO online2021 / volume2022",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2020.3922"
+    },
+    {
+      "topic": "G09 IJRR publication identity, formulas checked on stored manuscript",
+      "url": "https://journals.sagepub.com/doi/10.1177/02783649251344638"
+    },
+    {
+      "topic": "PTC NeurIPS2023",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/397271e11322fae8ba7f827c50ca8d9b-Abstract.html"
+    },
+    {
+      "topic": "FDFL NeurIPS2025",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ef158a0d4f5364741a571b8d1d44fb1b-Abstract-Conference.html"
+    }
+  ],
+  "records": [
+    {
+      "id": "R13",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/reverse_analysis_samples/R13.txt",
+      "source_git_blob_sha": "40c1247babfd15be1dcf3b44d08873f8d96231b8",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/reverse_analysis_samples/R13.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/reverse_analysis_samples/R13.pdf",
+        "sha256": "be4bf80d1c04ffb11b77e970ab48e8dab2d1c45626bebc16393a2ce6a26e772d",
+        "git_blob_sha": "23bd0fafadc223e162bf8efb288b9c7a747f0e35"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2023,
+      "venue_or_identity": "T-RO",
+      "version_status": "journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          13,
+          13
+        ]
+      ],
+      "workspace_text_sha256": "6c6c5bd1d857a63bee078e72467f8243d00d753b7fcd00976d8958896e7454cb"
+    },
+    {
+      "id": "R19",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/reverse_analysis_samples/R19.txt",
+      "source_git_blob_sha": "600dff64341407f7135d20cedc802916d0743f5c",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/reverse_analysis_samples/R19.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/reverse_analysis_samples/R19.pdf",
+        "sha256": "885f62e07ee4bd37fb0e08bdaa6068fd5e4e473d11e0be239ba8bdd2d8c393db",
+        "git_blob_sha": "a2defd594509015039e6951debdb51f4533ac6e9"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2019,
+      "venue_or_identity": "ICRA",
+      "version_status": "conference",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "workspace_text_sha256": "b7f9c7c63a0d84ff2cd8bc71eb8f015a10cd8db6055f97d233e21d76195e391e"
+    },
+    {
+      "id": "R21",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/reverse_analysis_samples/R21.txt",
+      "source_git_blob_sha": "3a09ec52e35912eefec517dc00c4ac9f7e70db9d",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/reverse_analysis_samples/R21.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/reverse_analysis_samples/R21.pdf",
+        "sha256": "86fdc0c9becea0b6cec335b1086bbf7b2be36e5be7fc42eaa2430c6e3f8126f1",
+        "git_blob_sha": "e6ab544afa28ebdc1940745329b3e4e5760af1f5"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2025,
+      "venue_or_identity": "T-RO",
+      "version_status": "journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          4
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          18,
+          18
+        ]
+      ],
+      "workspace_text_sha256": "f368ba5e94abcb17c407b90cb188de954d64be25294763c4735406843df0419c"
+    },
+    {
+      "id": "E17",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/field_papers/E17.txt",
+      "source_git_blob_sha": "e2abd443966a5d865cb9004e0b7fc34a224caf3a",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/field_papers/E17.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/field_papers/E17.pdf",
+        "sha256": "e3a6b2ab0dccf3b4e7f4ee251f3dae9ebe215fb13b2a422cde240f9d5bb04958",
+        "git_blob_sha": "d37fd8447a9b36cdba0750b48ab07f689318d4d7"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2026,
+      "venue_or_identity": "arXiv:2509.19696v4",
+      "version_status": "publication_venue_not_certified",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          12,
+          14
+        ]
+      ],
+      "workspace_text_sha256": "2eac8fb24e3107835884f738525efb4679dea39807e4e507ec6967b283748d92"
+    },
+    {
+      "id": "E27",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/field_papers/E27.txt",
+      "source_git_blob_sha": "d51749f74df3ff865179f7449c36d1965d1156dc",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/field_papers/E27.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/field_papers/E27.pdf",
+        "sha256": "94323bf41e835bdabd98056933b06d7a5b264b869b77c4a4eac23368430515fa",
+        "git_blob_sha": "5d1d8db416ce418773d7e84ae6bf8d3f50ecc3fd"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2025,
+      "venue_or_identity": "T-RO",
+      "version_status": "journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "workspace_text_sha256": "a11b872af3518c437fd6931d74ffdc88e8f5e00b568c5f6cfd5fc2cf6fb9b75c"
+    },
+    {
+      "id": "G12",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/field_supplements/G12.txt",
+      "source_git_blob_sha": "f9f5760b8d606dc209650cfc6d4d91a5ee4ef43b",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/field_supplements/G12.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/field_supplements/G12.pdf",
+        "sha256": "0c94e0814ff5e75654afb6d5a020b79f8d1958f2fe9df121e5cc5b0ef57a4d58",
+        "git_blob_sha": "0682c1dc2c67869b6a3b235660cea7f8dd79a1ec"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2025,
+      "venue_or_identity": "T-RO",
+      "version_status": "journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "workspace_text_sha256": "7a3c753af8c081bb265a9100c932c5ae69676c176b810653162f1cad1ff0d8c5"
+    },
+    {
+      "id": "E41",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/field_papers/E41.txt",
+      "source_git_blob_sha": "e1099916214e71ad8b7252eb8213c4bff3135c2a",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/field_papers/E41.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/field_papers/E41.pdf",
+        "sha256": "e71e6b1fb8696a4c2ea1370bc2d935de0c6cdcd10d2c9a51e3fc3afef4b71d4b",
+        "git_blob_sha": "586467e5c991ccf5b1a10659ac8ac58301c872e2"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2023,
+      "venue_or_identity": "TMECH",
+      "version_status": "adjacent_journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "workspace_text_sha256": "370b285e78e1864d2cba738dbbbd5575db7f96b8e21180ebe4c97400e778c4a8"
+    },
+    {
+      "id": "H01",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/field_supplements/H01.txt",
+      "source_git_blob_sha": "61786d36cd3a232cb0ce3a3419971400c54f350c",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/field_supplements/H01.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/field_supplements/H01.pdf",
+        "sha256": "3f0e0ea61ba901be3342e6885fc14013c87c22bf6becace8d668a0e7322aed2f",
+        "git_blob_sha": "0c4b776af4764ab930e8f0d3bafd926680c82bdd"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2024,
+      "venue_or_identity": "TIM",
+      "version_status": "comparison_journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "workspace_text_sha256": "184cc5db9fc698b66c51c694a644c680323d87130592b7d50bdc13bd8612f199"
+    },
+    {
+      "id": "FU",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/fu.txt",
+      "source_git_blob_sha": "3ed92587b84b4baa99664df296d6f6d5925132a7",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/fu.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/fu.pdf",
+        "sha256": "da5b55ffc997354b9ab1f7f0ec154b68657f9148b260c1745be8c29f77842a76",
+        "git_blob_sha": "5dbf15e8b50e2a1fc988e3e2d84cca6ad6ade544"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2025,
+      "venue_or_identity": "T-RO",
+      "version_status": "journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          3
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "workspace_text_sha256": "61fec35a2a9cebb57eefb7a4afd0c3ae695b0695baca3cbe146cd4a38a79b183"
+    },
+    {
+      "id": "WIJ",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/wijayarathne.txt",
+      "source_git_blob_sha": "8428ea761fb60a6171c76720c878104962199e78",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/wijayarathne.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/wijayarathne.pdf",
+        "sha256": "e94c6ed87f582f1c09bfba8bf138219ef40f921a4bd2f5529fabb1fe076a2c38",
+        "git_blob_sha": "f9cc2f449f33348840dd5d5d92341c1ef3fb4237"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2023,
+      "venue_or_identity": "T-RO",
+      "version_status": "journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          4
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "workspace_text_sha256": "d5f0f4f6230d7060e1014a6877c6604551fe14c4ea8b4bc64d564c5561d704e0"
+    },
+    {
+      "id": "HAN",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/haninger.txt",
+      "source_git_blob_sha": "ed1da0bca6869b175dc5471f6f68f6357e45f3c1",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/haninger.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/haninger.pdf",
+        "sha256": "7f5d44a37cd491ef651419a8456c4b0aac8cc99667dfae97dfd62be9013ec8c5",
+        "git_blob_sha": "3e655156bfb1cbe6c1f20bd8ec1156534fce20ac"
+      },
+      "review_scope": "identity_background_screen_only"
+    },
+    {
+      "id": "EX01",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/method_transfer/Huang2025_excitation.txt",
+      "source_git_blob_sha": "ceb63dbd652a278452b15bc1415e99513bfa25d0",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/method_transfer/Huang2025_excitation.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/method_transfer/Huang2025_excitation.pdf",
+        "sha256": "28a696750e5d71710303f06021d5a9ab1506f2815a1860c23999215d87940ffe",
+        "git_blob_sha": "f12384bf8769bd4010cce2046070e9e2969c14a1"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2025,
+      "venue_or_identity": "T-RO",
+      "version_status": "journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "workspace_text_sha256": "4b51b5eb1b0f1cb857319c58ccd71e1facf359d25932ab1d2dcbabbf488a5089"
+    },
+    {
+      "id": "S03",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/aris_supplements/S03.txt",
+      "source_git_blob_sha": "b81349b595f927ba9b6dede5104729d7b8eac656",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/aris_supplements/S03.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/aris_supplements/S03.pdf",
+        "sha256": "ab77cbd2d8fdb73eb9267e22d0a51cc1e555111b8cf5b68b63a92cd33e8633ab",
+        "git_blob_sha": "6134144d39517ea89248a7f7ed940b0e87fc090b"
+      },
+      "review_scope": "identity_background_screen_only"
+    },
+    {
+      "id": "C10",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/aris_supplements/C10.txt",
+      "source_git_blob_sha": "89f2fb4f2719e8b23d4efdd912b72c67b7094f31",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/aris_supplements/C10.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/aris_supplements/C10.pdf",
+        "sha256": "94d46e4399d9ce9cc6d1250a1352ceec41b57baaf44e7f5bc685929ca3fada43",
+        "git_blob_sha": "6f5e9c8e13651d91da77bc35166581aefc1ef62a"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2026,
+      "venue_or_identity": "IJRR",
+      "version_status": "journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          3
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "workspace_text_sha256": "57de47a2d6b39588dac5928a74b462a1ad3e8dda72e9ea3ae68d7aa5d17e6bb6"
+    },
+    {
+      "id": "C11",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/aris_supplements/C11.txt",
+      "source_git_blob_sha": "dd13ef3eddd687807a3abcae4dd975f0f5e6c8f5",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/aris_supplements/C11.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/aris_supplements/C11.pdf",
+        "sha256": "d3d70a09ce2e88ba735de0d82046424771d5b40c7c93b7c420a335c81b181a76",
+        "git_blob_sha": "36b01defcaa66574ced5ff16fdad3df3027b8995"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2025,
+      "venue_or_identity": "RA-L",
+      "version_status": "adjacent_journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "workspace_text_sha256": "9ba7ff3e8b4a745cb1507cdc9bada93efa558c3ad77df9fc9e2b004bf9c51d8c"
+    },
+    {
+      "id": "S04",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/aris_supplements/S04.txt",
+      "source_git_blob_sha": "307cc0f00794473d964cf3a9be187c3672bf929f",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/aris_supplements/S04.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/aris_supplements/S04.pdf",
+        "sha256": "e4dcf6c296a9a716293be1785708ad5e0282f2e0b55c924211a8b25e336a90bd",
+        "git_blob_sha": "4a8e696a7750994b323830223f3b0d2a840ce7ab"
+      },
+      "review_scope": "identity_background_screen_only"
+    },
+    {
+      "id": "E40",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/field_papers/E40.txt",
+      "source_git_blob_sha": "5c2ed449b9ba97c4df976a3f2776efa6f93791f3",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/field_papers/E40.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/field_papers/E40.pdf",
+        "sha256": "da5a79ede8701777f68dc7f504c8daed3ec2b17d2bb0ed20ae7c69f2e1a28c65",
+        "git_blob_sha": "5525c36e3d239936e59d0c55b4673a209c2e91b0"
+      },
+      "review_scope": "identity_background_screen_only"
+    },
+    {
+      "id": "E39",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/field_papers/E39.txt",
+      "source_git_blob_sha": "fc7d9b0b42345c152c91848c12bae96a43cc7fa3",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/field_papers/E39.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/field_papers/E39.pdf",
+        "sha256": "32960300e2d61d669865cf35865e1930c89670dd66b55f38e22427650740bf4b",
+        "git_blob_sha": "58ba5991fc191fbd35116f6161e5a3c79f685ec5"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2025,
+      "venue_or_identity": "TASE",
+      "version_status": "journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "workspace_text_sha256": "775e3ec196021406c8744cc440dbabf32fae6cd9b67221bd3da33073ceca1737"
+    },
+    {
+      "id": "G07",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/field_supplements/G07.txt",
+      "source_git_blob_sha": "0fa714f0d2717fe80ba27d83a436d0a572b30ca4",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/field_supplements/G07.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/field_supplements/G07.pdf",
+        "sha256": "98d0fd0c224136d4a9d0e9f195cf107da29f455c41e14a70989161935667fde6",
+        "git_blob_sha": "4b02d6597b013aa1af10cc044de19153db7cc6b4"
+      },
+      "review_scope": "identity_background_screen_only"
+    },
+    {
+      "id": "POL",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/pollayil.txt",
+      "source_git_blob_sha": "f5941188c5c61b158fc18c158259e239672c4e9d",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/pollayil.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/pollayil.pdf",
+        "sha256": "be45a4a09c0a281fe1700d44cfeb86407a23a481cb73afb7b59c8e3e486ffcd5",
+        "git_blob_sha": "1c4172395e6ccbc78380341aecdf3291f8f8848c"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2023,
+      "venue_or_identity": "T-RO",
+      "version_status": "journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "workspace_text_sha256": "dd9db7f7028e1e864400e56ff834839c47bf120a24c74a6c3f946ace0d1c0514"
+    },
+    {
+      "id": "YOPO",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/method_transfer/YOPO.txt",
+      "source_git_blob_sha": "fe32a67fe4bc86b0d84c38d7cbb8a21f17d75f09",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/method_transfer/YOPO.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/method_transfer/YOPO.pdf",
+        "sha256": "91c48521ecc2837ef724db74e62e2cea8e1b1aae1f7b160f820152c6e9b143ef",
+        "git_blob_sha": "002acc3f748cabf481add5d1bdea229e224d17c1"
+      },
+      "review_scope": "identity_background_screen_only"
+    },
+    {
+      "id": "IDOC",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/idoc.txt",
+      "source_git_blob_sha": "c7a0d35971baa367c4d00734ea86f3f20f0742b2",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/idoc.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/implicit_differentiation.pdf",
+        "sha256": "29f6867292bc199d77fae120d327715c56bae1f021c2af7a2ddcb76e510975ca",
+        "git_blob_sha": "94c2171c6a582f3b3f88cde5afa2702784a630e6"
+      },
+      "review_scope": "identity_background_screen_only"
+    },
+    {
+      "id": "NEOC",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/neoc.txt",
+      "source_git_blob_sha": "a76f44fe3f02e426ac571a40738215ac9d98c35d",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/neoc.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/NEOC.pdf",
+        "sha256": "3359f97104a431b83b3bfd09e597437209411ee86ff7bd1e7d889f1bfcda0b41",
+        "git_blob_sha": "764d63c064f842eb164259f6d1870cd9f39b71d1"
+      },
+      "review_scope": "identity_background_screen_only"
+    },
+    {
+      "id": "R11",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/reverse_analysis_samples/R11.txt",
+      "source_git_blob_sha": "a5f78d2943286df32ddb201bf38cf93cb436bb82",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/reverse_analysis_samples/R11.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/reverse_analysis_samples/R11.pdf",
+        "sha256": "edca9c4ed521d2ee2bc6ec68ccae936922dfad631d83110dfb174805e50c13e1",
+        "git_blob_sha": "84a377fcb25a3215aa6263d8c1ef5ac83daac874"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2011,
+      "venue_or_identity": "T-RO",
+      "version_status": "journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          3,
+          3
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "workspace_text_sha256": "058eae05318a8a5441baf16bca18da0a4469e08ae49468f9a6d9b7c189cda55b"
+    },
+    {
+      "id": "G09",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/field_supplements/G09.txt",
+      "source_git_blob_sha": "a359f58b993711987d9d65557fe0ca977e2d8ace",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/field_supplements/G09.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/field_supplements/G09.pdf",
+        "sha256": "06e9849e9828eb465fe086c777236d798182769e01d9803ed74030f9590b3300",
+        "git_blob_sha": "3d4ccc486c9a9ec8944205257ff937cbf24041c4"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2025,
+      "venue_or_identity": "IJRR",
+      "version_status": "publication_identity_checked_author_version",
+      "reviewed_pdf_page_ranges": [
+        [
+          3,
+          3
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "workspace_text_sha256": "a3cfe5fc8044ff5a361ff0ca2de43c82511f564761828e2ac5a622b2517eeb2f"
+    },
+    {
+      "id": "E28",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/field_papers/E28.txt",
+      "source_git_blob_sha": "9e16c44411b0ea3f4e133a3024c334ef0bbd4c4e",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/field_papers/E28.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/field_papers/E28.pdf",
+        "sha256": "b60e2359e42455c0f3f22fd7cca3624e8e7ad62eb68f3f0bd2384cac757f69f2",
+        "git_blob_sha": "4dfd467f4db870ab967c759adfa30c7ca658d9d4"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2023,
+      "venue_or_identity": "T-RO",
+      "version_status": "journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "workspace_text_sha256": "87563857df37bcaf865918476f0438e57f6c5999719010dc72c153e5124ecab9"
+    },
+    {
+      "id": "E14",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/field_papers/E14.txt",
+      "source_git_blob_sha": "2fad04ed3cfde2dbd274c34e0e44cb9e79ee31c7",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/field_papers/E14.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/field_papers/E14.pdf",
+        "sha256": "af52294fca6b7807391f292389967d78163aa143d9a92955925a7a0549024967",
+        "git_blob_sha": "550384d77e500241647c676c7c9c4fa6b4d209e5"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2022,
+      "venue_or_identity": "ICRA",
+      "version_status": "conference",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "workspace_text_sha256": "4e9ad38c7ff4bf09bf42cb4250b8c82cfdcc69263f7dd097438af28aa58d9ccd"
+    },
+    {
+      "id": "R03",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/reverse_analysis_samples/R03.txt",
+      "source_git_blob_sha": "1fab6fefe9fbb54f5eed004b4ca5a32c01186d93",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/reverse_analysis_samples/R03.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/reverse_analysis_samples/R03.pdf",
+        "sha256": "4e12d2dc38d92d07c60829819bf4fc11d967b35b2fb3b69312b1cfe74175c8bc",
+        "git_blob_sha": "cfcf9559249c99437d3a1f820473d5a37280a675"
+      },
+      "review_scope": "identity_background_screen_only"
+    },
+    {
+      "id": "R15",
+      "source_repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+      "source_commit": "1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2",
+      "source_path": "literature/extracted_text/reverse_analysis_samples/R15.txt",
+      "source_git_blob_sha": "e9fdefe7680b09f2c8ec8e5ca645c5e83da146f3",
+      "source_url": "https://github.com/yzhongjobs-dotcom/v2s-contact-force-control/blob/1d2fe3e4b8dbaa21b883a69228d83c87bb4c97c2/literature/extracted_text/reverse_analysis_samples/R15.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/v2s-contact-force-control",
+        "path": "literature/papers/reverse_analysis_samples/R15.pdf",
+        "sha256": "ed87e10164c937acc3169eaa39e07706b9d9308c5647891a2b6ecf08c6795660",
+        "git_blob_sha": "d418a510f57b44b12de35502a2ce89e5168624c6"
+      },
+      "review_scope": "identity_background_screen_only"
+    },
+    {
+      "id": "SPO",
+      "source_repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+      "source_commit": "8fff5f3cbb1d47405f54888c0e92c61d08e31ced",
+      "source_path": "source-materials/method-design-v4/spo.txt",
+      "source_git_blob_sha": "8561a2a9d88cfc8b54c8b882b955704f16c76d8a",
+      "source_url": "https://github.com/yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e/blob/8fff5f3cbb1d47405f54888c0e92c61d08e31ced/source-materials/method-design-v4/spo.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+        "path": "source-materials/method-design-v4/spo.pdf"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2022,
+      "venue_or_identity": "Management Science (online 2021, volume 2022)",
+      "version_status": "2020_author_version",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          3
+        ],
+        [
+          17,
+          17
+        ]
+      ],
+      "workspace_text_sha256": "4113d66828b3d8e70b6565ab4623c51645ea00159af1094787cb376416e0bc96"
+    },
+    {
+      "id": "VES",
+      "source_repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+      "source_commit": "8fff5f3cbb1d47405f54888c0e92c61d08e31ced",
+      "source_path": "source-materials/method-design-v4/ves.txt",
+      "source_git_blob_sha": "a9a8e1d34f59bb6e0488bcacd2b7fcd1bd4ae61b",
+      "source_url": "https://github.com/yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e/blob/8fff5f3cbb1d47405f54888c0e92c61d08e31ced/source-materials/method-design-v4/ves.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+        "path": "source-materials/method-design-v4/ves.pdf"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2022,
+      "venue_or_identity": "NeurIPS",
+      "version_status": "conference",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "workspace_text_sha256": "6454e7a51de5b729a95c623a15b329d15c8de3f66b6740d0fa5577456b16bb02"
+    },
+    {
+      "id": "PTC",
+      "source_repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+      "source_commit": "8fff5f3cbb1d47405f54888c0e92c61d08e31ced",
+      "source_path": "source-materials/method-design-v4/predict-calibrate.txt",
+      "source_git_blob_sha": "537cf2a69ed1c3c6606563a6e1ce26b97753f8f5",
+      "source_url": "https://github.com/yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e/blob/8fff5f3cbb1d47405f54888c0e92c61d08e31ced/source-materials/method-design-v4/predict-calibrate.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+        "path": "source-materials/method-design-v4/predict-calibrate.pdf"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2023,
+      "venue_or_identity": "NeurIPS",
+      "version_status": "conference",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "workspace_text_sha256": "360b546144dc67c70353c03fe7791f31dbf1ed030d8eb5962e8a6826fbe02a7d"
+    },
+    {
+      "id": "FDFL",
+      "source_repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+      "source_commit": "8fff5f3cbb1d47405f54888c0e92c61d08e31ced",
+      "source_path": "source-materials/method-design-v4/feasibility-dfl.txt",
+      "source_git_blob_sha": "9286eb6c0117ad37961edb101237a0ed3a80e053",
+      "source_url": "https://github.com/yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e/blob/8fff5f3cbb1d47405f54888c0e92c61d08e31ced/source-materials/method-design-v4/feasibility-dfl.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+        "path": "source-materials/method-design-v4/feasibility-dfl.pdf"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2025,
+      "venue_or_identity": "NeurIPS",
+      "version_status": "conference",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "workspace_text_sha256": "ddd34f4850bbf89e57a3a95e065a27d0edc87a7dbfa63e9f903cacfe9797e17e"
+    },
+    {
+      "id": "CWC",
+      "source_repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+      "source_commit": "8fff5f3cbb1d47405f54888c0e92c61d08e31ced",
+      "source_path": "source-materials/method-design-v3/HUMAN-TRO-2017-CWC.txt",
+      "source_git_blob_sha": "fc11418d94732c4d1b3b5435ea18e60277e9ad18",
+      "source_url": "https://github.com/yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e/blob/8fff5f3cbb1d47405f54888c0e92c61d08e31ced/source-materials/method-design-v3/HUMAN-TRO-2017-CWC.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+        "path": "source-materials/method-design-v3/HUMAN-TRO-2017-CWC.pdf"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2015,
+      "venue_or_identity": "ICRA (filename's TRO2017 label incorrect)",
+      "version_status": "author_version",
+      "reviewed_pdf_page_ranges": [
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "workspace_text_sha256": "45c1bdd6980f3a7c36214238f48c74965bed85c139e9bdb65fd136b9d0abd58c"
+    },
+    {
+      "id": "PSR",
+      "source_repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+      "source_commit": "8fff5f3cbb1d47405f54888c0e92c61d08e31ced",
+      "source_path": "source-materials/method-design-v3/HUMAN-IJRR-2011-PSR.txt",
+      "source_git_blob_sha": "191bbd5477c5b0196026aad5e394f6061fadf8bf",
+      "source_url": "https://github.com/yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e/blob/8fff5f3cbb1d47405f54888c0e92c61d08e31ced/source-materials/method-design-v3/HUMAN-IJRR-2011-PSR.txt",
+      "original_pdf": {
+        "repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+        "path": "source-materials/method-design-v3/HUMAN-IJRR-2011-PSR.pdf"
+      },
+      "review_scope": "key_passage_review",
+      "year": 2011,
+      "venue_or_identity": "IJRR research line",
+      "version_status": "8_page_author_version_not_final_layout",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "workspace_text_sha256": "1066adf2e203fd416029e89f70a2b9e43a855d69e547757b8df33f1afb0b9d32"
+    },
+    {
+      "id": "REUSS",
+      "source_repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+      "source_commit": "8fff5f3cbb1d47405f54888c0e92c61d08e31ced",
+      "source_path": "source-materials/user-batch-v2/End-to-End Learning of Hybrid Inverse Dynamics Models for Precise and Compliant Impedance Control.pdf",
+      "source_git_blob_sha": "8c50f141e971f3e2386ef6dce2daa6cab152f220",
+      "source_url": "https://github.com/yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e/blob/8fff5f3cbb1d47405f54888c0e92c61d08e31ced/source-materials/user-batch-v2/End-to-End Learning of Hybrid Inverse Dynamics Models for Precise and Compliant Impedance Control.pdf",
+      "review_scope": "key_passage_review",
+      "year": 2022,
+      "venue_or_identity": "RSS",
+      "version_status": "conference_author_version",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          3
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "direct_pdf_fetched_and_locally_extracted": true,
+      "workspace_text_sha256": "4762d5815ccc8e75bdd4562bb493535c5d7b7321731df16a2fe61e1e00d8e11e"
+    },
+    {
+      "id": "K16",
+      "source_repository": "yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e",
+      "source_commit": "8fff5f3cbb1d47405f54888c0e92c61d08e31ced",
+      "source_path": "source-materials/user-batch/Stability_Considerations_for_Variable_Impedance_Control.pdf",
+      "source_git_blob_sha": "4ba59dfef629c6d6736e1d203e61f4e3f5807e0a",
+      "source_url": "https://github.com/yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e/blob/8fff5f3cbb1d47405f54888c0e92c61d08e31ced/source-materials/user-batch/Stability_Considerations_for_Variable_Impedance_Control.pdf",
+      "review_scope": "key_passage_review",
+      "year": 2016,
+      "venue_or_identity": "T-RO",
+      "version_status": "journal",
+      "reviewed_pdf_page_ranges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "direct_pdf_fetched_and_locally_extracted": true,
+      "workspace_text_sha256": "df2c20b3900c62826c1cb963e3de8ed4de3b573877d490501e84a310c06410ac"
+    }
+  ]
+}
