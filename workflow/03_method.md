@@ -39,7 +39,7 @@ $$
 
 也可以从希望得到的性质反推数学结构。例如要让一条指令在整段时间内都处于允许区间，用非负且和为一的基函数混合一组区间内的系数，就能由凸性获得保证。接下来要看这种参数化排除了哪些有用轨迹，能否从导数关系继续处理速度限制。将连续条件变成容易执行的设计，是值得尝试的数学思路。另一种利用缩放和平移处理约束的构造见[原文证据卡中的 Huang](../references/studies/top_venue_idea_evidence_20261210.md)。
 
-若两个设计在相同条件下等价，找到能使它们分开的最小条件。若优势取决于某项结构，推演结构消失时应有什么变化。由此选择[验证](04_experiments.md)。更多例子见[机制协调](../references/studies/innovation_reasoning.md#combine)、[方法案例](../references/stages/03_method.md)和[数学探索](../references/ai_math_cases.md)。
+若两个设计在当前条件下等价，先判断等价性本身能否简化计算、揭示边界或指导选择。若预期它们在其他条件下表现不同，从任务或理论中找出有意义的分歧，推演差异何时出现、消失或反转，再选择[验证](04_experiments.md)。更多例子见[机制协调](../references/studies/innovation_reasoning.md#combine)、[方法案例](../references/stages/03_method.md)和[数学探索](../references/ai_math_cases.md)。
 
 ## 当验证结果与理论不符
 
