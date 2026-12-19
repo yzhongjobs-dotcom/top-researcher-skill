@@ -18,6 +18,7 @@
 |---|---|
 | 理解已有能力和研究机会 | [研究现状](workflow/01_literature.md) |
 | 选择与凝练值得做的问题 | [研究问题](workflow/02_problem.md) |
+| [跨案例推演](references/studies/innovation_reasoning.md) | 如何发现新问题、区分竞争解释、推导设计并判断适用边界 |
 | 把认识发展为 Idea 和方法 | [方法设计](workflow/03_method.md) |
 | 用证据检验机制和实际收益 | [实验](workflow/04_experiments.md) |
 | 判断实质进展和贡献层次 | [贡献定位](workflow/05_writing.md) |
