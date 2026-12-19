@@ -33,6 +33,7 @@ description: 指导高水平科研判断与方法创造，适用于选择值得�
 |---|---|
 | 已有工作真正能做什么，哪条主线最有潜力 | [研究现状](workflow/01_literature.md) |
 | 哪个问题值得研究，解决后有何分量 | [研究问题](workflow/02_problem.md) |
+| 怎样借经典方法发现新问题、构思不同解法 | [AI 与机器人创新案例](references/studies/innovation_by_design.md) |
 | 怎样把认识发展成 Idea、机制和完整方法 | [方法设计](workflow/03_method.md) |
 | 怎样设计有区分力、公平可信的验证 | [实验](workflow/04_experiments.md) |
 | 怎样判断实质进展与贡献层次 | [贡献定位](workflow/05_writing.md) |

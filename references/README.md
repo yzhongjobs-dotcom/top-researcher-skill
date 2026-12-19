@@ -12,6 +12,7 @@
 | [papers/](papers/) | 某一篇论文的问题、关键认识、改动和证据如何联系 |
 | [comparisons/](comparisons/) | 同一研究线前后版本或相近工作的改动有什么作用 |
 | [examples/](examples/README.md) | 首轮逆向分析、仿真及实验设计的详细经验 |
+| [AI 与机器人创新案例](studies/innovation_by_design.md) | 从经典方法的设计依据推演新问题、候选机制和区分性检验 |
 | [数学研究案例](ai_math_cases.md) | 数学探索和核验怎样推进认识 |
 | [既有反例记录](anti_patterns.md) | 遇到相应偏差时，对照原因与处理经验 |
 
