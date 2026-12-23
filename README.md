@@ -1,28 +1,26 @@
 # top-researcher-skill
 
-这是一个跨项目的科研思维与判断经验库，帮助研究者找到值得研究的问题、形成有分量的 Idea，并通过深入的理论与实验研究发展出可信贡献。
+跨项目的科研 Skill，支持研究者完成高水平的方法创新，并判断研究是否达到顶刊标准。
 
-## 内容怎样配合
+该 Skill 以科研流程为主干，以逐步追问推动创新，以达标标准指导迭代。
+
+## 内容结构
 
 | 层次 | 内容 | 作用 |
 |---|---|---|
-| [核心指导](SKILL.md) | 科研目标、研究逻辑与通用判断 | 帮助研究者判断什么值得做、怎样持续深入 |
-| [阶段经验](workflow/) | 现状、问题、方法、实验、贡献 | 按当前研究所处位置，将判断落实为研究行动 |
-| [参考与证据](references/README.md) | 跨论文经验、具体案例、原文来源及适用条件 | 以真实研究校准判断，启发迁移与构造 |
+| [SKILL.md](SKILL.md) | 完整流程、五个核心追问、达标标准、自主迭代 | 提供完整的核心指导，可独立使用 |
+| [workflow/](workflow/) | 现状、问题、方法、验证、贡献五个阶段 | 说明各阶段的研究方法、完成标准和常见错误 |
+| [references/](references/README.md) | 12 篇经典案例、顶刊论文分析、原文证据 | 提供相似问题的参考，并用于校准判断 |
 
-依据当前问题选读需要的内容。选主线、形成创新及理论与实验迭代相互联系；已有研究继承有效认识继续推进。
+## 按当前任务查阅
 
-## 按当前判断查阅
-
-| 当前任务 | 对应材料 |
+| 当前任务 | 材料 |
 |---|---|
-| 理解已有能力和研究机会 | [研究现状](workflow/01_literature.md) |
-| 选择与凝练值得做的问题 | [研究问题](workflow/02_problem.md) |
-| [跨案例推演](references/studies/innovation_reasoning.md) | 如何发现新问题、区分竞争解释、推导设计并判断适用边界 |
-| 把认识发展为 Idea 和方法 | [方法设计](workflow/03_method.md) |
-| 用证据检验机制和实际收益 | [实验](workflow/04_experiments.md) |
-| 判断实质进展和贡献层次 | [贡献定位](workflow/05_writing.md) |
-| 比较不同研究形态的价值 | [跨论文研究经验](references/studies/top_venue_idea_taste_20261210.md) · [原文证据卡](references/studies/top_venue_idea_evidence_20261210.md) |
-| 深入查某类做法或单篇依据 | [阶段案例索引](references/stages/README.md) · [论文画像](references/papers/) |
+| 明确已有方法的能力与局限 | [研究现状](workflow/01_literature.md) |
+| 确定值得研究的困难及其根源 | [研究问题](workflow/02_problem.md) |
+| 由困难的根源推导新方法 | [方法创新](workflow/03_method.md) · [12 篇经典案例](references/studies/innovation_by_design.md) |
+| 检验根源判断和实际收益 | [验证](workflow/04_experiments.md) |
+| 判断是否达标，准确表达贡献 | [贡献与写作](workflow/05_writing.md) |
+| 比较不同类型研究的价值 | [跨论文研究经验](references/studies/top_venue_idea_taste_20261210.md) · [原文证据](references/studies/top_venue_idea_evidence_20261210.md) |
 
-参考材料保留原文事实、作者主张、分析者归纳和证据边界。经典工作帮助理解机制与研究线，近年工作帮助理解前沿能力与研究机会；用当前任务和实际进展持续校准经验。
+案例用于启发分析，不作为固定模板。使用时应先独立分析当前问题，再核对案例的成立条件。
