@@ -10,7 +10,7 @@
 |---|---|---|
 | [SKILL.md](SKILL.md) | 使用方式、科研流程、五个核心追问、达标标准、迭代过程 | 提供完整的核心指导，可独立使用 |
 | [workflow/](workflow/) | 现状、问题、方法、验证、贡献五个阶段 | 说明各阶段的研究方法、完成标准和常见错误 |
-| [references/cases/](references/cases/README.md) | 创新案例、改进案例和推演练习，每篇独立成文 | 遇到相似困难或不足时，选读一至两篇 |
+| [references/cases/](references/cases/README.md) | 创新案例、改进案例和推演练习，每篇独立成文 | 遇到相似困难或不足时选读 |
 | [references/](references/README.md) | 阶段案例、论文画像和原文证据 | 核实依据，校准判断 |
 
 ## 按当前任务查阅
