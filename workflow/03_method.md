@@ -28,18 +28,23 @@
 
 **4. 将评价量转化为可调节的变量。** 若某一量仅用于评价结果，可分析能否将其改写为直接控制的对象。水下六足机器人研究（T-RO 2025）将复杂的稳定状态转化为允许的推力范围，使同一变量既能判断稳定性，也能用于增强稳定性。
 
-## 根源与可考虑的改变
+## 创新方法设计的六种方式
 
-下表用于启发分析，不要求逐项尝试，也不构成全部可能。先独立分析，需要借鉴时再查阅根源相近的案例。
+根据困难的根源选择相应方式。先独立分析，需要借鉴时再查阅根源相近的案例。六种方式可以结合使用，但应由同一个核心认识统领；它们用于启发分析，不构成全部可能。
 
-| 困难的根源 | 可考虑的改变 | 案例 |
-|---|---|---|
-| 沿用的假设不必要，或比实际需求更强 | 取消该假设，或寻找能保证目标的更弱条件 | [域随机化](../references/cases/domain_randomization.md)、[Transformer](../references/cases/transformer.md) |
-| 问题表述、学习对象或优化目标不合适 | 重新定义表述、对象或目标 | [ResNet](../references/cases/resnet.md)、[最大熵 IRL](../references/cases/maxent_irl.md)、[DDPM](../references/cases/ddpm.md) |
-| 数据利用不充分，或缺少关键数据 | 重新利用已有数据，或获取缺失数据 | [HER](../references/cases/her.md)、[DAgger](../references/cases/dagger.md) |
-| 直接求解困难，或机制过于复杂 | 分解问题，或以更简单的机制实现相同作用 | [早期扩散模型](../references/cases/diffusion.md)、[PPO](../references/cases/ppo.md) |
-| 多种方法各有优势，但难以兼得 | 从共同目标重新推导各部分的配合关系 | [SAC](../references/cases/sac.md)、[Adam](../references/cases/adam.md) |
-| 其他领域已解决结构相似的问题 | 核对成立条件，并根据当前任务加以改造 | [Diffusion Policy](../references/cases/diffusion_policy.md)、[早期扩散模型](../references/cases/diffusion.md) |
+| 方式 | 困难的根源 | 核心追问与改变 | 案例 |
+|---|---|---|---|
+| **1. 突破已有假设与约束** | 沿用的假设不必要，或比实际需求更强 | 目标真正需要什么条件？取消该假设，或寻找能保证目标的更弱条件 | [Transformer](../references/cases/transformer.md)、[域随机化](../references/cases/domain_randomization.md)、[Widanage 2025](../references/cases/robotics.md)、[Yang 2022](../references/cases/robotics.md)、[NEUM](../references/papers/R13_NEUM_TRO2023.md) |
+| **2. 重构问题表述** | 问题表述、学习对象或优化目标不合适 | 何种表述更符合问题的结构？重新定义变量、学习对象或目标 | [ResNet](../references/cases/resnet.md)、[最大熵 IRL](../references/cases/maxent_irl.md)、[DDPM](../references/cases/ddpm.md)、[Li 2015](../references/papers/L05_Li_TRO2015.md)、[Chen 2025](../references/cases/robotics.md)、[Bai](../references/papers/T06_Bai_TRO_CyclePGO.md) |
+| **3. 改进信息利用** | 数据利用不充分，或缺少关键数据 | 哪些信息尚未利用，哪些信息必须获取？重新利用已有数据，获取缺失数据，或直接利用不精确的信息 | [HER](../references/cases/her.md)、[DAgger](../references/cases/dagger.md)、[Xue](../references/papers/T03_Xue_IJRR.md) |
+| **4. 分解与简化求解机制** | 直接求解困难，或机制过于复杂 | 哪些部分可以分别求解，机制中真正起作用的是什么？分解问题，或以更简单的机制实现相同作用 | [早期扩散模型](../references/cases/diffusion.md)、[PPO](../references/cases/ppo.md)、[Wijayarathne 2023](../references/papers/Wij_Wijayarathne_TRO2023.md) |
+| **5. 融合与协同创新** | 多种方法各有优势，但难以兼得 | 各部分应分别承担什么作用？从共同目标重新推导各部分的分工与配合 | [SAC](../references/cases/sac.md)、[Adam](../references/cases/adam.md)、[Yang 2011](../references/papers/L02_Yang_TRO2011.md)、[Xing 2023](../references/papers/L10_Xing_TRO2023.md)、[Li 2018](../references/papers/L07_Li_TRO2018.md) |
+| **6. 跨领域迁移与改造** | 其他领域已解决结构相似的问题 | 原理论的哪些条件在当前任务中不成立？核对成立条件，并针对不满足之处加以改造 | [Diffusion Policy](../references/cases/diffusion_policy.md)、[早期扩散模型](../references/cases/diffusion.md)、[Belvedere 2025](../references/papers/T05_Belvedere_TRO2025.md)、[Buchli 2011](../references/papers/C02_Buchli_IJRR2011.md) |
+
+- **突破假设后，应明确新的依据。** 已有条件不再成立时，应找出仍然成立且可以利用的关系，否则方法缺少成立的基础。例如，Yang 2022 不再要求交互随时间重复，而是利用保持不变的空间约束（PDF p.2–3）。
+- **融合不等于叠加模块。** 各部分应有明确分工。例如，Yang 2011 以前馈力补偿可重复的扰动，以阻抗应对不稳定的交互，两者由同一代价函数推导得到。
+
+机器人论文的困难、改变与原文页码见[机器人论文补充案例](../references/cases/robotics.md)。
 
 ## 借鉴其他领域的方法
 
