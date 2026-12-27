@@ -11,7 +11,7 @@
 | [SKILL.md](SKILL.md) | 核心原则、科研流程、六步逻辑链、达标标准、迭代与协作 | 提供完整的核心指导，可独立使用 |
 | [workflow/](workflow/) | 现状、问题、改进构思、迭代、贡献五个文件 | 说明各阶段的做法、案例和常见错误 |
 | [references/cases/](references/cases/README.md) | [案例精要](references/cases/essentials.md)汇总 13 篇论文的逻辑链；案例索引按经典创新、持续深化、跨领域借鉴、结构性重构等角度组织 | 构思前通读精要，构思时按角度选读 |
-| [references/](references/README.md) | 阶段案例、论文画像和原文证据 | 核实依据，校准判断 |
+| [references/](references/README.md) | 论文画像、原文证据和实验设置分析 | 核实依据；评审时作为标准样本 |
 
 ## 按当前任务查阅
 
@@ -22,5 +22,6 @@
 | 由困难的根源构思改进 | [改进构思](workflow/03_method.md) · [案例索引](references/cases/README.md) |
 | 仿真验证预期优势，未达预期时分析根因 | [迭代](workflow/04_experiments.md) |
 | 判断是否达标，准确表达贡献 | [贡献与写作](workflow/05_writing.md) |
+| 评审文章或方法是否达到顶刊标准 | [评审标准](workflow/review.md) |
 
 案例用于启发分析，不作为固定模板。通过案例精要学习推理过程；分析具体课题时，应以当前课题的证据为依据，并核对案例的成立条件。
