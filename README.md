@@ -22,6 +22,5 @@
 | 由困难的根源构思改进 | [改进构思](workflow/03_method.md) · [案例索引](references/cases/README.md) |
 | 仿真验证预期优势，未达预期时分析根因 | [迭代](workflow/04_experiments.md) |
 | 判断是否达标，准确表达贡献 | [贡献与写作](workflow/05_writing.md) |
-| 比较不同类型研究的价值 | [跨论文研究经验](references/studies/top_venue_idea_taste_20261210.md) · [原文证据](references/studies/top_venue_idea_evidence_20261210.md) |
 
 案例用于启发分析，不作为固定模板。通过案例精要学习推理过程；分析具体课题时，应以当前课题的证据为依据，并核对案例的成立条件。
