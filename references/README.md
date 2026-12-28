@@ -6,9 +6,10 @@
 |---|---|
 | [案例索引](cases/README.md) | 创新：经典案例、机器人案例、基于基础论文改进的示范、增量与改进案例 |
 | [既有反例记录](anti_patterns.md) | 创新：遇到相应偏差时，对照原因与处理方式 |
-| [papers/](papers/) | 评审：33 篇样本的论文画像，记录问题、方法、证据与贡献，附原文页码 |
+| [papers/](papers/) | 评审：样本的论文画像，记录问题、方法、证据与贡献，附原文页码 |
 | [comparisons/](comparisons/) | 评审：同一研究线会议版与期刊版的对比 |
 | [examples/](examples/README.md) | 评审：首轮逆向分析，以及 36 篇论文的仿真与实验设置分析 |
+| [顶会顶刊 Idea 的判断](studies/top_venue_idea_taste_20261210.md) | 评审：基于 27 篇原文复核的 taste 研究 |
 | [原文证据卡](studies/top_venue_idea_evidence_20261210.md) · [材料身份](studies/top_venue_idea_sources_20261210.json) | 依据：27 项原文关键部分的核读记录 |
 | studies/innovation_pdfs/、../sources/ | 依据：经典案例与部分样本的 PDF 及索引 |
 

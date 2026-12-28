@@ -1,6 +1,6 @@
 # 顶会顶刊 Idea：27 项原文证据与判断
 
-2026-12-10。本文件逐项区分论文内容与读者归纳；页码为所存 PDF/作者稿的物理页码，通常不等于期刊印刷页码。本轮核读的是下列关键部分，不声称完整复核全部理论。旧画像作为定位线索，不能替代这里的原文。
+2026-12-10。与[综合报告](top_venue_idea_taste_20261210.md)配套。本文件逐项区分论文内容与读者归纳；页码为所存 PDF/作者稿的物理页码，通常不等于期刊印刷页码。本轮核读的是下列关键部分，不声称完整复核全部理论。旧画像作为定位线索，不能替代这里的原文。
 
 来源缩写：V=`yzhongjobs-dotcom/v2s-contact-force-control`；E=`yzhongjobs-dotcom/impedance-control-literature-review-harness-e2e`（分支 `scientific-core`）。具体文件和 Git blob 见[材料清单](top_venue_idea_sources_20261210.json)。以下归纳不恢复作者真实灵感产生顺序，也不解释审稿录用的因果。
 
