@@ -47,7 +47,7 @@
 | **2. 从必要目标中识别内在冲突** | 为什么改善一项必要性能会损害另一项？ | [NEUM](../references/papers/R13_NEUM_TRO2023.md)、[Xing 2023](../references/papers/L10_Xing_TRO2023.md)、[SAC](../references/cases/sac.md) |
 | **3. 从强方法中识别能力瓶颈** | 哪一结构或计算环节限制了性能？ | [Transformer](../references/cases/transformer.md)、[Piedra 2026](../references/cases/robotics.md)、[PPO](../references/cases/ppo.md) |
 | **4. 从理论与结果的差异中识别异常** | 理论上可行，为什么实际没有实现？理论认为不可行，为什么实际却有效？ | [ResNet](../references/cases/resnet.md)、[DDPM](../references/cases/ddpm.md)、[Buerger 与 Hogan 2007](https://doi.org/10.1109/TRO.2007.892229)（p.7） |
-| **5. 从学习与决策中识别信息缺失** | 缺少什么信息或判断依据？ | [HER](../references/cases/her.md)、[最大熵 IRL](../references/cases/maxent_irl.md)、[Kronander 2016](../references/papers/K16_Kronander_TRO2016.md) |
+| **5. 从学习与决策中查找判断依据** | 现有材料能确定什么？还可怎样使用它或补充选择依据？ | [HER](../references/cases/her.md)、[最大熵 IRL](../references/cases/maxent_irl.md)、[Kronander 2016](../references/papers/K16_Kronander_TRO2016.md) |
 | **6. 从已有能力与结构中发现机会** | 人或其他系统已具备的能力，或尚未利用的结构，能否带来突破？ | [Yang 2011](../references/papers/L02_Yang_TRO2011.md)、[Buchli 2011](../references/papers/C02_Buchli_IJRR2011.md)、[Bai](../references/papers/T06_Bai_TRO_CyclePGO.md) |
 
 ### 由 gap 推出核心困难
