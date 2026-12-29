@@ -1,6 +1,19 @@
-# 前作练习的可选提示
+# 前作练习与可选提示
 
-先从[开放题](../../workflow/03_method.md#练习自己找论文)选题。若没有进展，只看所选片段。下列数字和情境用于教学，具体做法与出处见各题对照。
+[返回构思](../../workflow/03_method.md#练习自己找论文)。选一项任务，先看前作，自己试改到能预测哪里会受益、哪里不会。再与论文对读，自己的不同解法也可能成立。
+
+| 起点与任务 | 成稿后对读 |
+|---|---|
+| A　[Xia 等](https://doi.org/10.1109/IROS55552.2023.10341612)在不同材料交界处保持接触力，初访时能用哪些记录 | [A](base_paper_example.md) |
+| B　未知起伏工件上的重复恒力打磨，自选一篇自适应控制前作 | [B](reconstruction.md#b) |
+| C　[SMILe](https://proceedings.mlr.press/v9/ross10a/ross10a.pdf) 从专家示范学习赛车驾驶 | [C](reconstruction.md#c) |
+| D　[Bahdanau 等](https://arxiv.org/pdf/1409.0473)的机器翻译 | [D](reconstruction.md#d) |
+| E　[早期扩散模型](https://arxiv.org/pdf/1503.03585v8)的图像生成 | [E](reconstruction.md#e) |
+| F　从 [Diffuser](https://proceedings.mlr.press/v162/janner22a/janner22a.pdf) 出发，用视觉示范教机器人操作 | [F](reconstruction.md#f) |
+
+## 可选提示
+
+遇阻时只看对应片段。下列数字和情境用于教学，具体做法与出处见各题对照。
 
 <a id="a"></a>
 
