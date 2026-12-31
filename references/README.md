@@ -13,7 +13,6 @@
 | [comparisons/](comparisons/) | 同一研究线前后版本或相近工作的改动有什么作用 |
 | [examples/](examples/README.md) | 首轮逆向分析、仿真及实验设计的详细经验 |
 | [案例索引](cases/README.md) | 如何由困难推导方法创新，如何由不足改进研究，以及推演练习。每次选读一至两篇 |
-| [候选 Idea：神经过程与接触响应场](studies/candidate_np_contact_field_20261231.md) | 待验证的 AI 与控制融合方向：学习空间关联，保留物理递推与控制优化 |
 | [数学研究案例](ai_math_cases.md) | 数学探索和核验怎样推进认识 |
 | [既有反例记录](anti_patterns.md) | 遇到相应偏差时，对照原因与处理经验 |
 
