@@ -11,6 +11,8 @@
 | E　[早期扩散模型](https://arxiv.org/pdf/1503.03585v8)的图像生成 | [E](reconstruction.md#e) |
 | F　从 [Diffuser](https://proceedings.mlr.press/v162/janner22a/janner22a.pdf) 出发，用视觉示范教机器人操作 | [F](reconstruction.md#f) |
 
+另可按需对读[AI 与控制的交叉创新](ai_control.md)：从整体或局部机制的新认识出发，利用两类方法的互补优势。
+
 ## 论文推演
 
 以下是按原文重建的几种思路。设问和小例子用于教学，作者的发现顺序无从得知。可按当前的研究兴趣选读。
