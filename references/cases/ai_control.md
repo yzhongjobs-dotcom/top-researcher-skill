@@ -11,7 +11,7 @@
 | 约束整段计划时，能直接改终样吗？向前看几步才够 | [OC-Flow、HardFlow 与 ConicFlow](ai_control_flow.md#hard) |
 | 两次预测的差值变小、能量下降各能说明什么 | [CFG-Ctrl 与 Lyapunov Guidance](ai_control_flow.md#guidance) |
 | 从示范学到的运动，受扰后还能回到目标吗 | [SEDS](ai_control_learning.md#seds) 与[从外层运动反推生成条件的 SFMDS](ai_control_learning.md#sfmds) |
-| 未知接触和未知风况下，哪些量能提前学，哪些要在线改 | [Yanghong Li 等](ai_control_learning.md#li)与 [Neural-Fly](ai_control_learning.md#fly) |
+| 未知接触和未知风况下，哪些量能提前学，哪些要在线改 | [原有 Yanghong Li T-RO 2025 案例](../papers/T02_Li_TRO2025.md)与 [Neural-Fly](ai_control_learning.md#fly) |
 | 学习究竟改变了预测控制里的什么 | [LMPC 的终端集和代价](ai_control_learning.md#lmpc)与 [Differentiable MPC 的模型学习](ai_control_learning.md#dmpc) |
 
 **同样一个「下降」，看它沿什么变化。** 生成时让图像能量下降、让最终路径各点避障、让期望运动接近目标、让接触误差逐次减小，涉及不同的状态、时刻和测量。读出中间哪条等式能把一项性质传给下一项。若缺了跟踪器、采样周期或本趟记录，先看缺口对实际结论有多大。
