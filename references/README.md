@@ -12,7 +12,7 @@
 | [papers/](papers/) | 某一篇论文的问题、关键认识、改动和证据如何联系 |
 | [comparisons/](comparisons/) | 同一研究线前后版本或相近工作的改动有什么作用 |
 | [examples/](examples/README.md) | 首轮逆向分析、仿真及实验设计的详细经验 |
-| [案例索引](cases/README.md) | 如何由困难推导方法创新，如何由不足改进研究，以及推演练习。每次选读一至两篇 |
+| [案例索引](cases/README.md) | [从前作练习构思](../workflow/03_method.md)，再对读成功改动和持续深化的案例 |
 | [数学研究案例](ai_math_cases.md) | 数学探索和核验怎样推进认识 |
 | [既有反例记录](anti_patterns.md) | 遇到相应偏差时，对照原因与处理经验 |
 
