@@ -32,7 +32,7 @@
 | 案例 | 借鉴与改造 |
 |---|---|
 | [Diffusion Policy](diffusion_policy.md) | 将图像生成中的扩散模型改造为机器人策略，解决复杂动作分布的表达与学习 |
-| [Li（T-RO 2025）](../papers/T02_Li_TRO2025.md) | 用前次输入与运动记录学习前馈，保留当前接触反馈，分开核查[单次稳定与跨试次收敛](ai_control_learning.md#li) |
+| [Li（T-RO 2025）](../papers/T02_Li_TRO2025.md) | 用前次输入与运动记录学习前馈，保留当前接触反馈，分开核查[单次稳定与跨试次收敛](../papers/T02_Li_TRO2025.md) |
 | [Belvedere（T-RO 2025）](../papers/T05_Belvedere_TRO2025.md) | 固定的辅助反馈难以反映预测控制的实际反馈特性，因此引入优化灵敏度分析，在线计算反馈增益 |
 | [Buchli（IJRR 2011）](../papers/C02_Buchli_IJRR2011.md) | 借鉴随机最优控制与强化学习，统一表示并优化机器人的轨迹和阻抗 |
 
