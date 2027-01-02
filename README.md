@@ -21,6 +21,7 @@
 | 以基础论文为起点产生新方法 | [改进构思](workflow/03_method.md) |
 | 由实际差距解释困难及其根源 | [研究问题](workflow/02_problem.md) |
 | 仿真验证预期优势，未达预期时分析根因 | [迭代](workflow/04_experiments.md) |
-| 判断是否达标，准确表达贡献 | [贡献与写作](workflow/05_writing.md) |
+| 在科研迭代中判断是否达标，准确表达贡献 | [贡献与写作](workflow/05_writing.md) |
+| 独立评估已有 Idea、文章或方法是否达到顶刊标准 | [评审标准](workflow/review.md) |
 
 [构思练习](workflow/03_method.md#练习自己找论文)可直接用当前论文。先自己试做，再对读解决相似困难的工作。案例不能替代当前课题的证据。
